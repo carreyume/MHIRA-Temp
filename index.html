@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>hemptech.org.my – Domain Not Available</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Top registrar bar */
+  .registrar-bar {
+    background: #1a1a2e;
+    color: #aaa;
+    font-size: 12px;
+    padding: 6px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .registrar-bar a {
+    color: #7ca9e0;
+    text-decoration: none;
+  }
+  .registrar-bar a:hover { text-decoration: underline; }
+
+  /* Header */
+  header {
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a1a2e;
+    letter-spacing: -0.3px;
+  }
+  .logo-icon {
+    width: 28px;
+    height: 28px;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 900;
+  }
+  .header-nav {
+    display: flex;
+    gap: 20px;
+    font-size: 13px;
+  }
+  .header-nav a {
+    color: #555;
+    text-decoration: none;
+  }
+  .header-nav a:hover { color: #2563eb; }
+  .btn-primary {
+    background: #2563eb;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 7px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  /* Main content */
+  main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px 40px;
+  }
+
+  .status-badge {
+    background: #fef3c7;
+    color: #92400e;
+    border: 1px solid #fcd34d;
+    border-radius: 20px;
+    padding: 5px 14px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+
+  .domain-display {
+    font-size: 32px;
+    font-weight: 700;
+    color: #111;
+    letter-spacing: -0.5px;
+    margin-bottom: 10px;
+    word-break: break-all;
+    text-align: center;
+  }
+
+  .status-line {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 40px;
+    text-align: center;
+  }
+
+  /* Info card */
+  .info-card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 560px;
+    overflow: hidden;
+    margin-bottom: 28px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  }
+
+  .info-card-header {
+    background: #f9fafb;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .status-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #f59e0b;
+    box-shadow: 0 0 0 3px #fef3c7;
+  }
+  .info-card-header h3 {
+    font-size: 13px;
+    font-weight: 600;
+    color: #374151;
+  }
+
+  .info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    border-bottom: 1px solid #f3f4f6;
+    font-size: 13px;
+  }
+  .info-row:last-child { border-bottom: none; }
+  .info-label { color: #6b7280; }
+  .info-value { color: #111; font-weight: 500; }
+  .info-value.red { color: #dc2626; }
+  .info-value.amber { color: #d97706; }
+  .info-value.green { color: #16a34a; }
+
+  /* Acquire box */
+  .acquire-box {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 10px;
+    padding: 22px 24px;
+    width: 100%;
+    max-width: 560px;
+    margin-bottom: 28px;
+    text-align: center;
+  }
+  .acquire-box h4 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #1e3a8a;
+    margin-bottom: 6px;
+  }
+  .acquire-box p {
+    font-size: 13px;
+    color: #3b82f6;
+    margin-bottom: 16px;
+  }
+  .price-tag {
+    font-size: 28px;
+    font-weight: 800;
+    color: #1d4ed8;
+    margin-bottom: 16px;
+    display: block;
+  }
+  .price-note {
+    font-size: 11px;
+    color: #6b7280;
+    display: block;
+    margin-top: -10px;
+    margin-bottom: 16px;
+  }
+  .btn-acquire {
+    display: inline-block;
+    background: #2563eb;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 28px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .btn-acquire:hover { background: #1d4ed8; }
+
+  /* Alt domains */
+  .alt-section {
+    width: 100%;
+    max-width: 560px;
+    margin-bottom: 40px;
+  }
+  .alt-section h5 {
+    font-size: 12px;
+    font-weight: 600;
+    color: #9ca3af;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin-bottom: 12px;
+  }
+  .alt-domains {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .alt-domain {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 10px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+  }
+  .alt-name { color: #374151; font-weight: 500; }
+  .alt-avail { color: #16a34a; font-size: 12px; font-weight: 600; }
+  .alt-price { color: #6b7280; font-size: 12px; }
+
+  /* WHOIS note */
+  .whois-note {
+    font-size: 12px;
+    color: #9ca3af;
+    text-align: center;
+    max-width: 480px;
+    line-height: 1.6;
+  }
+  .whois-note a { color: #3b82f6; text-decoration: none; }
+
+  /* Footer */
+  footer {
+    background: #1a1a2e;
+    color: #6b7280;
+    font-size: 12px;
+    padding: 18px 24px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  footer a { color: #9ca3af; text-decoration: none; }
+  footer a:hover { color: #d1d5db; }
+  .footer-links { display: flex; gap: 16px; }
+
+  @media (max-width: 480px) {
+    .domain-display { font-size: 22px; }
+    .alt-domains { grid-template-columns: 1fr; }
+    .header-nav { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="registrar-bar">
+  <span>NetRegistry Domain Services &nbsp;·&nbsp; <a href="#">Support</a> &nbsp;·&nbsp; <a href="#">Login</a></span>
+  <span>1-800-555-0199</span>
+</div>
+
+<header>
+  <div class="logo">
+    <div class="logo-icon">N</div>
+    NetRegistry
+  </div>
+  <nav class="header-nav">
+    <a href="#">Domains</a>
+    <a href="#">Hosting</a>
+    <a href="#">SSL</a>
+    <a href="#">Support</a>
+  </nav>
+  <a href="#" class="btn-primary">Register a Domain</a>
+</header>
+
+<main>
+  <div class="status-badge">⚠ Domain Unavailable</div>
+
+  <div class="domain-display" id="domain-name">yourdomain.com</div>
+  <p class="status-line">This domain is currently registered and not available for purchase.</p>
+
+  <div class="info-card">
+    <div class="info-card-header">
+      <div class="status-dot"></div>
+      <h3>Domain Registration Details</h3>
+    </div>
+    <div class="info-row">
+      <span class="info-label">Status</span>
+      <span class="info-value red">clientTransferProhibited</span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">Registrar</span>
+      <span class="info-value">NetRegistry Pty Ltd</span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">Created</span>
+      <span class="info-value" id="date-created">—</span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">Expires</span>
+      <span class="info-value amber" id="date-expires">—</span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">Updated</span>
+      <span class="info-value" id="date-updated">—</span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">DNSSEC</span>
+      <span class="info-value">unsigned</span>
+    </div>
+  </div>
+
+  <div class="acquire-box">
+    <h4>Interested in this domain?</h4>
+    <p>You may be able to acquire it through a domain broker service.</p>
+    <span class="price-tag">Make an offer</span>
+    <span class="price-note">Typical .com acquisitions start from USD 500+</span>
+    <a href="#" class="btn-acquire">Contact Domain Broker</a>
+  </div>
+
+  <div class="alt-section">
+    <h5>Available alternatives</h5>
+    <div class="alt-domains" id="alt-domains">
+      <!-- populated by JS -->
+    </div>
+  </div>
+
+  <p class="whois-note">
+    WHOIS data is provided for informational purposes only. For full registration details,
+    visit <a href="#">IANA WHOIS</a> or contact the registrar directly.
+    Domain availability and pricing subject to change without notice.
+  </p>
+</main>
+
+<footer>
+  <span>© 2025 NetRegistry Domain Services. All rights reserved.</span>
+  <div class="footer-links">
+    <a href="#">Privacy Policy</a>
+    <a href="#">Terms of Use</a>
+    <a href="#">WHOIS</a>
+    <a href="#">Contact</a>
+  </div>
+</footer>
+
+<script>
+  // Pull domain from URL or use placeholder
+  // Domain is fixed for hemptech.org.my holding page
+  const domain = 'hemptech.org.my';
+  document.getElementById('domain-name').textContent = domain;
+
+
+  // Generate plausible-looking dates
+  const now = new Date();
+  const created = new Date(now);
+  created.setFullYear(created.getFullYear() - Math.floor(Math.random() * 8 + 2));
+  const expires = new Date(now);
+  expires.setFullYear(expires.getFullYear() + Math.floor(Math.random() * 2 + 1));
+  const updated = new Date(now);
+  updated.setMonth(updated.getMonth() - Math.floor(Math.random() * 5 + 1));
+
+  const fmt = d => d.toLocaleDateString('en-US', { year:'numeric', month:'long', day:'numeric' });
+  document.getElementById('date-created').textContent = fmt(created);
+  document.getElementById('date-expires').textContent = fmt(expires);
+  document.getElementById('date-updated').textContent = fmt(updated);
+
+  // Generate alt domain suggestions
+  const base = 'hemptech';
+  const tlds = ['.net', '.org', '.io', '.co', '.info'];
+  const prices = ['$10.99/yr', '$12.49/yr', '$39.99/yr', '$9.99/yr', '$3.49/yr'];
+  const container = document.getElementById('alt-domains');
+  tlds.forEach((tld, i) => {
+    const div = document.createElement('div');
+    div.className = 'alt-domain';
+    div.innerHTML = `<span class="alt-name">${base}${tld}</span><span class="alt-avail">Available · </span><span class="alt-price">${prices[i]}</span>`;
+    container.appendChild(div);
+  });
+</script>
+</body>
+</html>
